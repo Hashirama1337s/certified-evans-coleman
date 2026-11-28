@@ -225,6 +225,7 @@ v1.0.2: privacy correction (2026-11-17): two path-patch entries redacted (see PA
 
 ## Related projects
 
+- [certified-page-instanton](https://github.com/Hashirama1337s/certified-page-instanton): another one-unstable-mode count, for the Page instanton (a Lambda>0 Einstein instanton), proved with two replayable certificates (DOI 10.5281/zenodo.24638248).
 - [certified-quantum-ball](https://github.com/Hashirama1337s/certified-quantum-ball): the certified one-loop quantum push on the Evans-Coleman critical solution, and its sign (toward trapping)
 - [certified-page-time](https://github.com/Hashirama1337s/certified-page-time): certified Page evaporation constants (entropy ratio and Page time) of a Schwarzschild black hole emitting photons and gravitons
 - [certified-bowen-york-spin](https://github.com/Hashirama1337s/certified-bowen-york-spin): the certified spin ceiling of Bowen-York black holes
