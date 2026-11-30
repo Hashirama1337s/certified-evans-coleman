@@ -10,34 +10,32 @@ Moki & Julio · 2026 · version 1.0.2
 
 ## In plain words
 
-**The big question.** When a ball of light (radiation) collapses under its own gravity, a tiny change in the starting
-push decides its fate: a black hole, or a cloud that disperses. What happens exactly on the dividing line?
+**The big question.** When a ball of light collapses under its own gravity, a tiny change in the push decides its fate:
+a black hole, or a cloud that spreads out again. What happens exactly on the dividing line?
 
-**The picture.** Roll a ball up a hill road. Too gentle and it rolls back (the cloud disperses); too hard and it goes
-over the top (a black hole). Exactly right, and it creeps up and balances on the crest. That crest is the
-**Evans-Coleman solution**. A road crest has one way to fall off, back or over; a mountain top has many. Which is this?
-**Where the picture breaks.** This crest never sits still: the collapse shrinks forever while keeping its shape, so
-"falling off" means a disturbance growing relative to the shrinking. And we test only round pushes, not lopsided ones.
+**The picture.** Roll a ball up a hill road. Too gentle and it rolls back; too hard and it goes over the top. Exactly
+right, and it balances on the crest: the **Evans-Coleman solution**. A road crest has one way to fall off; a mountain
+top has many. Which is this? **Where the picture breaks.** This crest shrinks forever while keeping its shape, so
+"falling off" means growing relative to the shrinking; and we test only round pushes, not lopsided ones.
 
-**The surprise.** On the dividing line the collapse keeps its shape as it shrinks. Evans and Coleman (1994) saw it in
-simulations; Koike, Hara and Adachi (1995), Hara, Koike and Adachi (1996) and Maison (1995) computed its one unstable
-direction, whose rate sets the "critical exponent" γ ≈ 0.3558 of black-hole formation. Those numbers are theirs.
+**The surprise.** On the dividing line the collapse keeps its shape as it shrinks. Evans and Coleman found it in
+simulations in 1994, and Koike, Hara, Adachi and Maison computed its one unstable direction, whose rate sets the
+"critical exponent": how fast the black hole's size grows as you push past the line. Those numbers are theirs.
 
-**What was missing.** As far as our prior-art search found (refreshed to 16 November 2026), there was no checkable proof
-that this solution exists, or that it has only one unstable direction. Hara, Koike and Adachi gave a shooting argument
-and proposed a computer-assisted proof.
+**What was missing.** As far as our prior-art search found, there was no checkable proof that this solution exists, or
+that it has only one way to fall.
 
-**Where we are.** We certified both, with every number carrying a guaranteed error radius. Two programs, the second
-written blind in a different way, prove that the solution exists; they agree to 19 digits, though we do not claim they
-found the same solution. To count the ways to fall, the computer walks around a half-disc of possible growth rates out
-to radius 40, and one function turns by exactly one half-turn; a certified "Far Wall" rules out every growing
-disturbance beyond. So among round pushes that are smooth where the fluid moves at the speed of sound there is exactly
-one way to fall, at rate κ\* = 2.810552549 ± 3.83 × 10⁻¹⁰, with γ = 1/κ\*. Of nine sealed tests, four held, three failed
-and two were void; all stay on the record. The checks are our own internal, AI-assisted seats, not external peer
-review. Not proved: nonlinear stability, the black-hole mass law, anything about lopsided pushes.
+**Where we are.** We proved both, with every number carrying a guaranteed error bar. Two programs, built in different
+ways, each prove that a solution exists in a tiny box (that both found the same one is not proved). To count the ways to fall, the computer walks around a region of possible growth
+rates and counts, and a certified "Far Wall" shuts out everything beyond it. Answer: **exactly one**, among small,
+round pushes that are smooth where the gas moves at the speed of sound. Checked by our own AI-assisted seats, not peer
+reviewed; full limits below.
 
-**Why it matters.** It confirms, with proof, numbers first computed in 1994-1996. And the Far Wall turns infinitely many
-possible growth rates into a finite count; it may carry over to other problems (untested).
+**Why it matters.** It confirms, with proof, numbers first computed in 1994-1996, and the Far Wall turns infinitely many
+possibilities into a finite count.
+
+**If you want to build on this.** Re-run the quick checks in about 20 minutes: `python tools/reproduce.py --tier quick`
+ends with `[reproduce] ALL CHECKS PASS`.
 
 ![Left: the plane of growth rates with the counting path of radius 40 and the Far Wall beyond it; right: the net turning of D ends at exactly one half-turn, so exactly one growing mode](figures/one-way-to-fall.svg)
 
