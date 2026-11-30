@@ -10,27 +10,34 @@ Moki & Julio · 2026 · version 1.0.2
 
 ## In plain words
 
-When radiation (a gas of light) collapses under its own gravity, a small change in the starting push decides between
-two fates: a black hole, or a cloud that disperses. Exactly on the dividing line, simulations since 1994 show a special
-collapse that keeps its shape while it shrinks: the Evans-Coleman solution. Physicists computed it numerically and
-found that it has one unstable direction, whose rate sets the famous "critical exponent" γ ≈ 0.3558 of black-hole
-formation. But there was no checkable proof that this solution exists, and no proof that it has only one unstable
-direction.
+**The big question.** When a ball of light (radiation) collapses under its own gravity, a tiny change in the starting
+push decides its fate: a black hole, or a cloud that disperses. What happens exactly on the dividing line?
 
-We certified both. Every number in the proof is stored with an error radius, and every step rounds outward, so what
-comes out is a theorem, not an estimate. One program follows the solution with Taylor models and closes it with a
-fixed-point test. A second program, written blind with Chebyshev series and a sign-change theorem, proves it again.
-Then we counted the growing disturbances: exactly one, for every round push that is smooth where the fluid moves at the
-speed of sound.
+**The picture.** Roll a ball up a hill road. Too gentle and it rolls back (the cloud disperses); too hard and it goes
+over the top (a black hole). Exactly right, and it creeps up and balances on the crest. That crest is the
+**Evans-Coleman solution**. A road crest has one way to fall off, back or over; a mountain top has many. Which is this?
+**Where the picture breaks.** This crest never sits still: the collapse shrinks forever while keeping its shape, so
+"falling off" means a disturbance growing relative to the shrinking. And we test only round pushes, not lopsided ones.
 
-**The magic trick.** Two programs, built in different ways, the second written without seeing the first, proved that
-the ball of light exists, and their answers agree to 19 digits. Then a wall built at infinity shuts out every
-fast-growing or fast-ringing disturbance, so a finite computation can count all the ways to fall: exactly one.
+**The surprise.** On the dividing line the collapse keeps its shape as it shrinks. Evans and Coleman (1994) saw it in
+simulations; Koike, Hara and Adachi (1995), Hara, Koike and Adachi (1996) and Maison (1995) computed its one unstable
+direction, whose rate sets the "critical exponent" γ ≈ 0.3558 of black-hole formation. Those numbers are theirs.
 
-**The idea in one picture.** A ball balanced on a ridge: it can roll off in exactly one direction, and we prove there is
-no second one. **Where the picture breaks.** This ball is not sitting still. It shrinks forever while keeping its
-shape, so "rolling off" means growing relative to the shrinking. And we only test round pushes; lopsided ones are not
-covered.
+**What was missing.** As far as our prior-art search found (refreshed to 16 November 2026), there was no checkable proof
+that this solution exists, or that it has only one unstable direction. Hara, Koike and Adachi gave a shooting argument
+and proposed a computer-assisted proof.
+
+**Where we are.** We certified both, with every number carrying a guaranteed error radius. Two programs, the second
+written blind in a different way, prove that the solution exists; they agree to 19 digits, though we do not claim they
+found the same solution. To count the ways to fall, the computer walks around a half-disc of possible growth rates out
+to radius 40, and one function turns by exactly one half-turn; a certified "Far Wall" rules out every growing
+disturbance beyond. So among round pushes that are smooth where the fluid moves at the speed of sound there is exactly
+one way to fall, at rate κ\* = 2.810552549 ± 3.83 × 10⁻¹⁰, with γ = 1/κ\*. Of nine sealed tests, four held, three failed
+and two were void; all stay on the record. The checks are our own internal, AI-assisted seats, not external peer
+review. Not proved: nonlinear stability, the black-hole mass law, anything about lopsided pushes.
+
+**Why it matters.** It confirms, with proof, numbers first computed in 1994-1996. And the Far Wall turns infinitely many
+possible growth rates into a finite count; it may carry over to other problems (untested).
 
 ![Left: the plane of growth rates with the counting path of radius 40 and the Far Wall beyond it; right: the net turning of D ends at exactly one half-turn, so exactly one growing mode](figures/one-way-to-fall.svg)
 
