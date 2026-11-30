@@ -4,7 +4,9 @@ title: "A certified Evans-Coleman critical solution: existence, one growing sphe
 authors:
   - name: "Moki & Julio"
 version: "1.0.2"
+date-released: "2026-11-18"
 doi: "10.5281/zenodo.24303877"
+repository-code: "https://github.com/Hashirama1337s/certified-evans-coleman"
 license: CC-BY-4.0
 keywords:
   - critical collapse

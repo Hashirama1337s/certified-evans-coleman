@@ -365,7 +365,7 @@ exponent n* < 0 is a certified saddle), so the incoming wave w_− is only an O(
 regular centre needs an incoming wave as strong as the outgoing one. Both cannot hold.
 
 **Step 1 (sonic representation).** For Re κ ≥ 0 > d every sonic-analytic solution satisfies
-w_−(x) = ∫_x^0 E_−(s,x)[b_−+w_+ + g_−](s) ds/ℓ_−(s), E_−(s,x) = exp(−∫_x^s (κ − b_−−)/ℓ_−): the homogeneous solution
+w_−(x) = ∫_x^0 E_−(s,x)\[b_−+w_+ + g_−](s) ds/ℓ_−(s), E_−(s,x) = exp(−∫_x^s (κ − b_−−)/ℓ_−): the homogeneous solution
 behaves like |x|^{−(κ−d)/λ'}, which is unbounded, so its coefficient is zero.
 
 **Step 2 (second-order Levinson slaving; Lemma 2.1 of PROOF-B4-v4, re-derived symbolically by a referee).** Put
