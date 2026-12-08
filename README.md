@@ -10,31 +10,41 @@ Moki & Julio · 2026 · version 1.0.2
 
 ## In plain words
 
-**The big question.** When a ball of light collapses under its own gravity, a tiny change in the push decides its fate:
+**The question.** When a ball of light collapses under its own gravity, a tiny change in the push decides its fate:
 a black hole, or a cloud that spreads out again. What happens exactly on the dividing line?
 
-**The picture.** Roll a ball up a hill road. Too gentle and it rolls back; too hard and it goes over the top. Exactly
-right, and it balances on the crest: the **Evans-Coleman solution**. A road crest has one way to fall off; a mountain
-top has many. Which is this? **Where the picture breaks.** This crest shrinks forever while keeping its shape, so
-"falling off" means growing relative to the shrinking; and we test only round pushes, not lopsided ones.
+**The analogy.** Roll a ball up a hill road. Too gentle and it rolls back; too hard and it goes over the top. Exactly
+right, and it balances on the crest: the **Evans-Coleman solution**. A road crest has one way to fall off (along the
+road, forward or back); a mountain top has many. Which is this? Where the picture breaks: this crest shrinks forever
+while keeping its shape, so "falling off" means growing relative to the shrinking; and we test only round pushes, not
+lopsided ones.
 
 **The surprise.** On the dividing line the collapse keeps its shape as it shrinks. Evans and Coleman found it in
 simulations in 1994, and Koike, Hara, Adachi and Maison computed its one unstable direction, whose rate sets the
 "critical exponent": how fast the black hole's size grows as you push past the line. Those numbers are theirs.
 
-**What was missing.** As far as our prior-art search found, there was no checkable proof that this solution exists, or
-that it has only one way to fall.
+**What nobody knew.** As far as our prior-art search found (refreshed to 16 November 2026), there was no checkable
+proof that this solution exists, or that it has only one way to fall.
 
 **Where we are.** We proved both, with every number carrying a guaranteed error bar. Two programs, built in different
-ways, each prove that a solution exists in a tiny box (that both found the same one is not proved). To count the ways to fall, the computer walks around a region of possible growth
-rates and counts, and a certified "Far Wall" shuts out everything beyond it. Answer: **exactly one**, among small,
-round pushes that are smooth where the gas moves at the speed of sound. Checked by our own AI-assisted seats, not peer
-reviewed; full limits below.
+ways, each prove that a solution exists in a tiny box (that both found the same one is not proved). To count the ways
+to fall, the computer walks around a region of possible growth rates and counts how often a function turns, and a
+certified "Far Wall" shuts out everything beyond it. Answer: **exactly one**, among small, round pushes that are smooth
+where the gas moves at the speed of sound. Each test had its pass rule written down and hashed before it ran: of nine,
+four held, three FAILED and two were VOID. The misses are the earlier existence attempts: three did not certify, one
+first scored as a pass was corrected to VOID when a library default was found to have cut an input short, and one
+duplicate seal was never run. Checked by the lab's own seats, not peer reviewed; full limits below.
 
-**Why it matters.** It confirms, with proof, numbers first computed in 1994-1996, and the Far Wall turns infinitely many
-possibilities into a finite count.
+**Why it matters.** It confirms, with proof, numbers first computed in 1994-1996, and the Far Wall turns infinitely
+many possibilities into a finite count.
 
-**If you want to build on this.** Re-run the quick checks in about 20 minutes: `python tools/reproduce.py --tier quick`
+**Magic-trick line.** Walk once around a half-disc of possible growth rates and the counted function turns exactly one
+half-turn: one way to fall, proved, with the growth rate 2.810552549 boxed to within 3.83 × 10⁻¹⁰.
+
+**Ceiling line.** Round disturbances only, linear only, no proof that the solution is the only one in its box, and the
+black-hole mass law itself is not proved; lopsided pushes are the next door.
+
+If you want to build on this, re-run the quick checks in about 20 minutes: `python tools/reproduce.py --tier quick`
 ends with `[reproduce] ALL CHECKS PASS`.
 
 ![Left: the plane of growth rates with the counting path of radius 40 and the Far Wall beyond it; right: the net turning of D ends at exactly one half-turn, so exactly one growing mode](figures/one-way-to-fall.svg)
