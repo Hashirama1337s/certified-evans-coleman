@@ -58,7 +58,7 @@ about non-spherical perturbations. Limitations are listed in Section 11.
 Notation (Section 2): KHA variables (N, A, ω, V) as functions of x = ln(−r/t); the sonic point sits at x = 0; linear
 perturbations behave as e^{κ s} with s = −ln(−t). "Certified" means proved by a computer with outward-rounded ball
 arithmetic (python-flint arb/acb), inside a sealed test (Section 9). "Proved" means a written argument checked by at least
-one internal hostile referee seat.
+one internal strict referee seat.
 
 **Theorem 1 (existence, first implementation; CERTIFIED, sealed test E5).** For k = 1/3 the self-similar Einstein-Euler
 system in KHA variables has a solution that is regular at the centre (x → −∞), real-analytic through the sonic point
@@ -516,7 +516,7 @@ HOLD: E5, B5C, M and G2.
 
 **Internal referee seats.** "Seats" are separate internal working sessions of the lab with their own files. Referee and
 blind seats are internal checks, not external peer review. A blind seat did not see our code or the values it was asked
-to reproduce, except as disclosed. Seven hostile referee reports cover this work:
+to reproduce, except as disclosed. Seven strict referee reports cover this work:
 
 | seat | object | findings | what was done |
 |---|---|---|---|
@@ -529,7 +529,7 @@ to reproduce, except as disclosed. Seven hostile referee reports cover this work
 | REFEREE-B4TAIL | tail \|κ\| ≥ 2000 | claim holds; positive control WRONG as a control; hygiene fixes | fw_tail2 with new controls, strict assertions, rerun; AMEND2 updated |
 
 No report found an error in a certified value that survived into the results above. This release text had one internal
-hostile referee round (seats/REFEREE-RELEASE.md, READY WITH FIXES, fixes applied).
+strict referee round (seats/REFEREE-RELEASE.md, READY WITH FIXES, fixes applied).
 
 **Clean-room replay.** From a fresh copy of the repository, using only the documented commands (`tools/reproduce.md`):
 all 108 pinned files match their ledger sha256; the full tier regenerated all nine data files byte for byte and reproduced
@@ -601,7 +601,7 @@ to the lab's after removing run times only (`results/CLEANROOM-REPORT.md`; 3.5 h
   second implementation alone, run on the B5 solution (which we do not claim equals E5); the first engine confirms only
   its first 10 digits. We stopped there and attempted no
   identification of κ*.
-- **Review status.** One internal hostile referee round on the release text (seats/REFEREE-RELEASE.md, READY WITH
+- **Review status.** One internal strict referee round on the release text (seats/REFEREE-RELEASE.md, READY WITH
   FIXES, fixes applied); prior-art refresh to 2026-11-16.
 
 ## 12. Related work and credit

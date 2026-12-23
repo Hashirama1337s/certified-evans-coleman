@@ -67,7 +67,7 @@ so "rolling off" means growing relative to the shrinking. And we only test round
   We found no earlier certified mode count for a continuously self-similar critical solution of gravitational collapse,
   nor for a fluid.
 - **Checked.** Four sealed tests HOLD (E5, B5C, M, G2); earlier existence attempts FAILED three
-  times and one was VOID, all listed (a duplicate seal, VOID, was never run). Seven internal hostile referee reports (not external peer review); every blocking fix they
+  times and one was VOID, all listed (a duplicate seal, VOID, was never run). Seven internal strict referee reports (not external peer review); every blocking fix they
   asked for was made and rerun. Blind second κ\* (own equations, own gauge, own code, sealed test G2): HOLD, on the B5 solution, inside our enclosure, 13 digits. Lean checks the Far Wall's Collatz step: the rows on all 133 bulk cells and the tail, and the implication to the bootstrap bound. The entries themselves come from ball arithmetic, so the Far Wall as a whole is not Lean-checked. A clean-room
   replay from this repository alone (fresh copy, documented commands only) regenerated every data file bit for bit and
   reproduced every certified run, including the count and the blind κ\*: [results/CLEANROOM-REPORT.md](results/CLEANROOM-REPORT.md).
@@ -88,7 +88,7 @@ so "rolling off" means growing relative to the shrinking. And we only test round
 - **Fairness notes are observations.** KHA's printed eq. (18) third line looks like a misprint; HKA's printed gauge mode
   0.35699 looks like a dropped digit of 0.356992; Evans and Coleman's printed m/r and Ω sit 0.25% and 4% above both of our
   implementations, cause untested.
-- Review status: one internal hostile referee round on the release text (seats/REFEREE-RELEASE.md, READY WITH FIXES, fixes applied); prior-art refresh to 2026-11-16.
+- Review status: one internal strict referee round on the release text (seats/REFEREE-RELEASE.md, READY WITH FIXES, fixes applied); prior-art refresh to 2026-11-16.
 
 ## How it works
 
