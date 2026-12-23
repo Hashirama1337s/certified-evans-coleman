@@ -133,9 +133,14 @@ What this work leaves open, for anyone who wants to take the next step.
   progress by us (November 2026). *Start here:* paper.md, Sections 3, 5 and 7. *Ceiling:* the word "spherical"
   removed from the theorem.
 - **Newton's version: the first Hunter solution.** A gas cloud at one fixed temperature in Newton's gravity has a family
-  of self-similar collapses, the Hunter solutions; constructing the first one is stated as an open problem.
+  of self-similar collapses, the Hunter solutions; constructing the first one was stated as an open problem.
   *Status:* open according to Sandine 2025 ([arXiv:2508.05817](https://arxiv.org/abs/2508.05817), Section 1.1; no
-  later construction found in our search of 17 November 2026). *Start here:* our two existence engines, built for a
+  later construction found in our search of 17 November 2026). *Update, 23 December 2026:* Yukie Maeda has since posted
+  a claimed existence proof for a first Hunter-type solution (18 November 2026,
+  [Zenodo 24346418](https://doi.org/10.5281/zenodo.24346418)), with follow-ups on its modes
+  ([24397489](https://doi.org/10.5281/zenodo.24397489)) and on uniqueness within an enclosure
+  ([24430572](https://doi.org/10.5281/zenodo.24430572)). It does not claim that the solution is the one known
+  numerically as Hunter (A). We have not checked the proofs. *Start here:* our two existence engines, built for a
   solution through a sonic point matched to a regular centre. *Ceiling:* an existence proof for the first Hunter
   solution.
 - **Stiff matter: does the solution survive past k ≈ 0.89.** For pressure p = kρ with k above about 0.89 the sonic
