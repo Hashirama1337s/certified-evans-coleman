@@ -10,7 +10,34 @@ Moki & Julio · 2026 · version 1.0.2
 
 **Read** [paper.md](paper.md) · **PDF** [paper.pdf](paper.pdf) · **Re-run** [tools/reproduce.md](tools/reproduce.md) · **Check** [CLAIMS.md](CLAIMS.md) and [SCORECARD.md](SCORECARD.md) · **Specialists** [TECHNICAL.md](TECHNICAL.md)
 
+## At a glance
+
+| | |
+|---|---|
+| **What we found** | The ball of radiation balanced exactly between collapse and escape exists, and has exactly one way to fall among small, smooth, round disturbances. |
+| **How sure we are** | Proved, with guaranteed error bars on every number. The numbers themselves were first computed by others in 1994-1996. Not yet reviewed by a human expert. |
+| **Still open** | Lopsided disturbances, large disturbances, and the black-hole mass law. |
+
 ## In plain words
+
+**The question.** When a ball of light collapses under its own gravity, a tiny change in the push decides its fate: a black hole, or a cloud that spreads out again. What happens exactly on the dividing line?
+
+**The analogy.** Roll a ball up a hill road. Too gentle and it rolls back; too hard and it goes over. Exactly right, and it balances on the crest. A road crest has one way to fall off, while a mountain top has many. Which kind is this?
+
+**The surprise.** On the dividing line, the collapse keeps its shape while it shrinks. Evans and Coleman found this in simulations in 1994. Others then computed that it behaves like the road crest: one way to fall, whose rate sets how fast the black hole's size grows as you push past the line.
+
+**What nobody knew.** As far as our dated search found, there was no checkable proof that this solution exists, or that it has only one way to fall.
+
+**Where we are.** We proved both, for small, round disturbances that are smooth where the gas moves at the speed of sound. Of nine sealed tests, four held, three failed and two were void.
+
+**Why it matters.** It puts a proof under numbers physicists have used since the 1990s, and turns infinitely many possibilities into a finite count.
+
+**Magic-trick line.** Walk once around a half-disc of possible growth rates, and one number makes exactly one half-turn: one way to fall.
+
+**Ceiling line.** Round and small disturbances only. We do not prove that the solution is the only one of its kind.
+
+<details>
+<summary><b>The longer story: credits, exact numbers and every miss</b></summary>
 
 **The question.** When a ball of light collapses under its own gravity, a tiny change in the push decides its fate:
 a black hole, or a cloud that spreads out again. What happens exactly on the dividing line?
@@ -45,6 +72,8 @@ half-turn: one way to fall, proved, with the growth rate 2.810552549 boxed to wi
 
 **Ceiling line.** Round disturbances only, linear only, no proof that the solution is the only one in its box, and the
 black-hole mass law itself is not proved; lopsided pushes are the next door.
+
+</details>
 
 If you want to build on this, re-run the quick checks in about 20 minutes: `python tools/reproduce.py --tier quick`
 ends with `[reproduce] ALL CHECKS PASS`.
