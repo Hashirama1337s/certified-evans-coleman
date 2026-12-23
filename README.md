@@ -2,6 +2,8 @@
 
 **A collapsing ball of radiation balanced exactly between becoming a black hole and flying apart is proved to exist, and among round disturbances to have exactly one way to fall; this confirms, with proof, numbers first computed in 1994-1996.**
 
+![The edge of a black hole: A solution sits right at the edge of collapse, and we prove it exists. One growing mode, counting round disturbances only.](brand/header.svg)
+
 [![DOI 10.5281/zenodo.24303877](brand/doi.svg)](https://doi.org/10.5281/zenodo.24303877) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio · 2026 · version 1.0.2
